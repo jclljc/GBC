@@ -1,4 +1,10 @@
 # GBC: Gaussian-Based-Colorization-and-Super-Resolution-for-3D-Reconstruction
+
+> [!IMPORTANT]
+> **[jclljc/GBC](https://github.com/jclljc/GBC) is the current repository for GBC.** The previous repository (`ffftuanxxx/GBC`) became unavailable after GitHub restricted the original account as part of its risk controls.
+>
+> See the [pre-migration file history](.github/last-updated.csv) for each file’s original update time and commit.
+
 ## Overview  
 - Our project, GBC, takes low quality monochrome video as input and generates a high resoluted, colored 3D scene using following advanced techniques.
 - [[Paper]](https://doi.org/10.1145/3703619.3706039)   [[DEMO]](http://elucidator.cn/gbc-demo/)  \
@@ -40,7 +46,7 @@
 ### Environment Setup
 1. Download this repository:
 ```bash
-git clone https://github.com/ffftuanxxx/GBC.git
+git clone https://github.com/jclljc/GBC.git
 ```
 2. Install dependencies:
 - 2.1
