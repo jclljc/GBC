@@ -2,8 +2,6 @@
 
 > [!IMPORTANT]
 > **[jclljc/GBC](https://github.com/jclljc/GBC) is the current repository for GBC.** The previous repository (`ffftuanxxx/GBC`) became unavailable after GitHub restricted the original account as part of its risk controls.
->
-> See the [pre-migration file history](.github/last-updated.csv) for each file’s original update time and commit.
 
 ## Overview  
 - Our project, GBC, takes low quality monochrome video as input and generates a high resoluted, colored 3D scene using following advanced techniques.
